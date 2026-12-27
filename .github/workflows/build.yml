@@ -1,0 +1,65 @@
+name: Build KanyeGram
+on: workflow_dispatch
+
+jobs:
+  apk:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      # before setup-java: the current sdkmanager needs a newer Java than the build
+      - name: Android SDK
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build golang yasm nasm
+          SDKM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager
+          yes | $SDKM --licenses > /dev/null || true
+          $SDKM "ndk;21.4.7075529" "cmake;3.10.2.4988404" "build-tools;30.0.3" "build-tools;33.0.0" "platforms;android-33"
+          cp $ANDROID_HOME/build-tools/30.0.3/dx $ANDROID_HOME/build-tools/33.0.0/dx
+          cp $ANDROID_HOME/build-tools/30.0.3/lib/dx.jar $ANDROID_HOME/build-tools/33.0.0/lib/dx.jar
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 11
+
+      - name: Native libs
+        run: |
+          export NDK=$ANDROID_HOME/ndk/21.4.7075529
+          export NINJA_PATH=/usr/bin/ninja
+          cd TMessagesProj/jni
+          ./build_libvpx_clang.sh
+          ./build_ffmpeg_clang.sh
+          ./patch_ffmpeg.sh
+          ./patch_boringssl.sh
+          ./build_boringssl.sh
+
+      - name: Build
+        env:
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+        run: |
+          printf 'APP_ID = %s\nAPP_HASH = %s\n' "$API_ID" "$API_HASH" > API_KEYS
+          sed -i 's/^APP_PACKAGE=.*/APP_PACKAGE=com.kanyegram.app/' gradle.properties
+          bash gradlew :TMessagesProj_App:assembleAfatRelease
+
+      - name: Sign
+        env:
+          KS: ${{ secrets.KEYSTORE_BASE64 }}
+          PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          echo "$KS" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          BT=$ANDROID_HOME/build-tools/33.0.0
+          $BT/zipalign -f -p 4 TMessagesProj_App/build/outputs/apk/afat/release/app.apk "$RUNNER_TEMP/aligned.apk"
+          $BT/apksigner sign --ks "$RUNNER_TEMP/release.keystore" --ks-key-alias "$ALIAS" \
+            --ks-pass env:PASS --key-pass env:PASS --out KanyeGram.apk "$RUNNER_TEMP/aligned.apk"
+          $BT/apksigner verify KanyeGram.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KanyeGram
+          path: KanyeGram.apk
