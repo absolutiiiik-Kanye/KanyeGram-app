@@ -1,21 +1,35 @@
-name: Server check
+name: Server image
 on:
   push:
     branches: [v13]
+    paths: ['.github/workflows/server-check.yml']
+
+permissions:
+  contents: write
 
 jobs:
-  go:
+  image:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/setup-go@v5
         with:
           go-version: '1.23.0'
           cache: false
-      - name: Compile Teamgram with layer 231
+      - name: Patch Teamgram (layer 231, +7 000 numbers)
         run: |
           git clone --depth 1 https://github.com/teamgram/teamgram-server
           cd teamgram-server
           git log -1 --format=%H
           go get github.com/teamgram/proto@v0.231.0
-          go build ./app/...
-          git diff --stat
+          sed -i 's/if !phonenumbers.IsValidNumber(pNumber) {/if !phonenumbers.IsValidNumber(pNumber) \&\& !strings.HasPrefix(number, "+7000") {/' pkg/phonenumber/phone_number_helper.go
+          grep -q '+7000' pkg/phonenumber/phone_number_helper.go
+          go build ./app/... ./pkg/...
+      - name: Build image
+        run: |
+          docker build -t teamgram-server-teamgram teamgram-server
+          docker save teamgram-server-teamgram | gzip > teamgram-image.tar.gz
+          ls -lh teamgram-image.tar.gz
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create server-231 teamgram-image.tar.gz -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Teamgram server, layer 231" --notes "Prebuilt server image"
