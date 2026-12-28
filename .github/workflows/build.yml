@@ -1,0 +1,53 @@
+name: Build KanyeGram
+on: workflow_dispatch
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: jlumbroso/free-disk-space@54081f138730dfa15788a46383842cd2f914a1be
+        with:
+          tool-cache: false
+          android: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build meson nasm yasm gperf pkg-config unzip golang
+          SDKM=$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager
+          yes | $SDKM --licenses > /dev/null || true
+          $SDKM "ndk;27.2.12479018" "cmake;3.22.1" "platforms;android-36" "build-tools;36.0.0"
+          T="aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android"
+          rustup target add $T
+          rustup toolchain install 1.96.1 $(for t in $T; do printf -- '-t %s ' $t; done)
+      - name: Build
+        env:
+          API_ID: ${{ secrets.API_ID }}
+          API_HASH: ${{ secrets.API_HASH }}
+        run: |
+          sed -i "s/^APP_ID=.*/APP_ID=$API_ID/; s/^APP_HASH=.*/APP_HASH=$API_HASH/" gradle.properties
+          echo "org.gradle.workers.max=1" >> gradle.properties
+          bash gradlew :TMessagesProj_App:assembleAfatRelease
+      - name: Sign
+        env:
+          KS: ${{ secrets.KEYSTORE_BASE64 }}
+          PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          echo "$KS" | base64 -d > "$RUNNER_TEMP/release.keystore"
+          BT=$ANDROID_HOME/build-tools/36.0.0
+          $BT/zipalign -f -p 4 TMessagesProj_App/build/outputs/apk/afat/release/app.apk "$RUNNER_TEMP/aligned.apk"
+          $BT/apksigner sign --ks "$RUNNER_TEMP/release.keystore" --ks-key-alias "$ALIAS" \
+            --ks-pass env:PASS --key-pass env:PASS --out KanyeGram.apk "$RUNNER_TEMP/aligned.apk"
+          $BT/apksigner verify KanyeGram.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KanyeGram
+          path: KanyeGram.apk
