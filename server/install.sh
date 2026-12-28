@@ -3,8 +3,8 @@
 # Safe to run again. Does not touch the Teamgram containers.
 set -euo pipefail
 IP=31.77.147.119
-RAW=https://github.com/absolutiiiik-Kanye/KanyeGram-app/releases/download/gramsrv-setup
 DIR=/root/gramsrv
+SRC=$(cd "$(dirname "$0")" && pwd)
 
 command -v git >/dev/null && command -v openssl >/dev/null && command -v python3 >/dev/null \
   || { apt-get update && apt-get install -y git openssl python3; }
@@ -20,7 +20,7 @@ if [ ! -f "$ENVF" ]; then
 fi
 
 # login code receiver
-curl -fsSL "$RAW/otp.py" -o /root/otp.py
+cp "$SRC/otp.py" /root/otp.py
 printf 'OTP_SECRET=%s\n' "$(grep '^TELESRV_OTP_WEBHOOK_SECRET=' "$ENVF" | cut -d= -f2-)" > /root/otp.env
 chmod 600 /root/otp.env
 cat > /etc/systemd/system/kanyegram-otp.service <<'UNIT'
