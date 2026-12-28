@@ -644,7 +644,7 @@
     <string name="AwaitingEncryption">Ждём, когда %s будет в сети...</string>
     <string name="EncryptionRejected">Секретный чат отменён</string>
     <string name="EncryptionProcessing">Обмен ключами шифрования...</string>
-    <string name="EncryptedChatStartedOutgoing">"Теперь Вы и %s в секретном чате. "</string>
+    <string name="EncryptedChatStartedOutgoing">Теперь Вы и %s в секретном чате. </string>
     <string name="EncryptedChatStartedIncoming">Вы присоединились к секретному чату.</string>
     <string name="ClearHistory">Очистить историю</string>
     <string name="ClearAllHistory">Очистить историю</string>
@@ -1767,7 +1767,7 @@
     <string name="SharedContactAdd">ДОБАВИТЬ</string>
     <string name="SharedContactMessage">НАПИСАТЬ</string>
     <string name="ReportSpamLocationNoCaps">Группа не связана с местом?</string>
-    <string name="AddContactFullChatNoCaps">"Добавить %1$s в контакты "</string>
+    <string name="AddContactFullChatNoCaps">Добавить %1$s в контакты </string>
     <string name="AddContactChatNoCaps">Добавить контакт</string>
     <string name="ReportSpamUserNoCaps">Заблокировать</string>
     <string name="ReportSpamNoCaps">Сообщить о спаме</string>
@@ -2045,7 +2045,7 @@
     <string name="VideoQualityIsTooLow">Качество видео слишком низкое для изменения настроек сжатия.</string>
     <string name="TextSelectionHint">Удерживайте нужное **слово**, затем выделите курсором текст, чтобы копировать или цитировать его.</string>
     <string name="CardNumberCopied">Номер карты скопирован в буфер обмена.</string>
-    <string name="CopyCardNumber">"Копировать карту "</string>
+    <string name="CopyCardNumber">Копировать карту </string>
     <string name="DiceInfo2">Чтобы сделать бросок, отправьте эмодзи **:кубик:**</string>
     <string name="DartInfo">Испытайте удачу, отправив эмодзи **дартс**.</string>
     <string name="DiceEmojiInfo">Отправьте эмодзи %1$s, чтобы испытать удачу.</string>
@@ -2127,7 +2127,7 @@
     <string name="ForwardingFromNames">От %s</string>
     <string name="NoWordsRecognized">Не удалось распознать речь.</string>
     <string name="RateTranscription">Оцените расшифровку звука</string>
-    <string name="NotificationMessageGiftCode">"%1$s отправил(а) Вам подарочный код на подписку Telegram Premium на %2$s "</string>
+    <string name="NotificationMessageGiftCode">%1$s отправил(а) Вам подарочный код на подписку Telegram Premium на %2$s </string>
     <string name="NotificationMessageGiveaway">%1$s отправил(а) Вам сообщение о розыгрыше %2$s x Premium на %3$s мес.</string>
     <string name="NotificationMessageStarsGiveaway2">%1$s отправил(а) Вам сообщение о розыгрыше &#11088;&#65039; %3$s — %2$s</string>
     <string name="NotificationMessageChannelGiveaway">%1$s опубликовал(а) сообщение о розыгрыше %2$s x Premium на %3$s мес.</string>
@@ -2201,8 +2201,8 @@
     <string name="NotificationMessageGroupSticker">%1$s отправил(а) стикер в «%2$s»</string>
     <string name="NotificationMessageGroupStickerEmoji">%1$s отправил(а) стикер %3$s в «%2$s»</string>
     <string name="NotificationMessageRecurringPay">%1$s оплатили счёт на сумму %2$s</string>
-    <string name="NotificationPaidMedia_one">"Медиаконтент за &#11088;&#65039; %1$d "</string>
-    <string name="NotificationPaidMedia_other">"Медиаконтент за &#11088;&#65039; %1$d "</string>
+    <string name="NotificationPaidMedia_one">Медиаконтент за &#11088;&#65039; %1$d </string>
+    <string name="NotificationPaidMedia_other">Медиаконтент за &#11088;&#65039; %1$d </string>
     <string name="NotificationMessagePaidMedia_one">%2$s отправил(а) Вам публикацию стоимостью %1$d звезда</string>
     <string name="NotificationMessagePaidMedia_other">%2$s отправил(а) Вам публикацию стоимостью %1$d звезды</string>
     <string name="NotificationChannelMessagePaidMedia_one">%2$s опубликовал(а) сообщение стоимостью %1$d звезда</string>
@@ -2833,7 +2833,7 @@
     <string name="ResetChatBackgroundsInfo">Удалить все загруженные обои и восстановить предустановленные.</string>
     <string name="ResetChatBackgroundsAlertTitle">Сбросить все обои</string>
     <string name="ResetChatBackgroundsAlert">Вы точно хотите сбросить все обои?</string>
-    <string name="DeleteChatBackgroundsAlert">"Вы точно хотите удалить выбранные обои? "</string>
+    <string name="DeleteChatBackgroundsAlert">Вы точно хотите удалить выбранные обои? </string>
     <string name="BackgroundPreview">Предпросмотр обоев</string>
     <string name="BackgroundPreviewLine1">Иногда обои выглядят лучше с эффектом размытия.</string>
     <string name="BackgroundPreviewLine2">Отличная идея.</string>
@@ -3823,7 +3823,7 @@
     <string name="AudiosSavedHint_other">%1$d файла сохранено в музыку.</string>
     <string name="MediaSavedHint_one">%1$d медиафайл сохранён в галерею.</string>
     <string name="MediaSavedHint_other">%1$d медиафайла сохранено в галерею.</string>
-    <string name="PleaseEnterCurrentPasswordGiftTransfer">"Для отправки **%s** через Fragment введите свой пароль. "</string>
+    <string name="PleaseEnterCurrentPasswordGiftTransfer">Для отправки **%s** через Fragment введите свой пароль. </string>
     <string name="DataSettings">Данные и память</string>
     <string name="DataUsage">Использование сети и кэша</string>
     <string name="StorageUsage">Использование памяти</string>
@@ -4209,7 +4209,7 @@
     <string name="LeaveChats">Покинуть %1$s</string>
     <string name="TooManyCommunities">Максимум сообществ</string>
     <string name="TooManyCommunitiesHintJoin">У Вас максимальное число групп и каналов. Пожалуйста, сперва покиньте какую-нибудь группу или канал.</string>
-    <string name="TooManyCommunitiesHintCreate">"У Вас максимальное число групп и каналов. Перед созданием новых необходимо покинуть несколько из них. "</string>
+    <string name="TooManyCommunitiesHintCreate">У Вас максимальное число групп и каналов. Перед созданием новых необходимо покинуть несколько из них. </string>
     <string name="TooManyCommunitiesHintEdit">У Вас максимальное число групп и каналов.\nПо техническим причинам для изменения этой настройки нужно покинуть какую-нибудь группу или канал.</string>
     <string name="UserChannelTooMuchJoin">У пользователя максимальное число групп и каналов. Пожалуйста, предложите ему сперва покинуть какую-нибудь группу или канал.</string>
     <string name="LimitReachedPinnedTopics">У Вас закреплено максимальное число тем: %d.</string>
@@ -5158,8 +5158,8 @@
     <string name="VideosSelected_other">Выбрано %1$d видео</string>
     <string name="MediaSelected_one">Выбран %1$d медиафайл</string>
     <string name="MediaSelected_other">Выбрано %1$d медиафайлов</string>
-    <string name="ThemeInstallCount_one">"Число установок: %1$d "</string>
-    <string name="ThemeInstallCount_other">"Число установок: %1$d "</string>
+    <string name="ThemeInstallCount_one">Число установок: %1$d </string>
+    <string name="ThemeInstallCount_other">Число установок: %1$d </string>
     <string name="CountOfResults_one">%1$d из %2$d</string>
     <string name="CountOfResults_other">%1$d из %2$d</string>
     <string name="UsersCount_one">%1$d пользователю</string>
@@ -5655,7 +5655,7 @@
     <string name="PushReactPoll">%2$s на Ваш опрос «%3$s»</string>
     <string name="PushReactTodo">%2$s на Ваш список %3$s</string>
     <string name="PushReactQuiz">%2$s на Вашу викторину «%3$s»</string>
-    <string name="PushReactGame">"%2$s на Вашу игру "</string>
+    <string name="PushReactGame">%2$s на Вашу игру </string>
     <string name="PushReactInvoice">%2$s на счёт от Вас</string>
     <string name="PushReactGif">%2$s на Ваш GIF</string>
     <string name="PushChatReactText">%3$s на Ваше «%4$s»</string>
@@ -5825,7 +5825,7 @@
     <string name="LimitReachedPublicLinksLocked">Вы используете слишком много публичных ссылок. Пожалуйста, сперва сбросьте одну из ссылок на свои группы или каналы. Мы работаем над возможностью увеличения лимита в будущем.</string>
     <string name="YourPublicCommunities">Ваши публичные сообщества</string>
     <string name="LimitReachedFolders">У Вас уже есть **%1$d** папок, это максимальное количество. Его можно увеличить до **%2$d**, оформив подписку **Telegram Premium**.</string>
-    <string name="LimitReachedFoldersPremium">"У Вас уже есть **%1$d** папок на этом аккаунте, это максимальное количество. "</string>
+    <string name="LimitReachedFoldersPremium">У Вас уже есть **%1$d** папок на этом аккаунте, это максимальное количество. </string>
     <string name="LimitReachedFoldersLocked">У Вас уже есть **%1$d** папок, это максимальное количество. Мы работаем над возможностью увеличения лимита в будущем.</string>
     <string name="LimitReachedChatInFolders">В папке не может быть больше **%1$d** чатов. С подпиской **Telegram Premium** количество чатов можно увеличить до **%2$d**.</string>
     <string name="LimitReachedChatInFoldersPremium">К сожалению, в папке не может быть больше **%1$d** чатов. Пожалуйста, создайте новую папку.</string>
@@ -5857,7 +5857,7 @@
     <string name="PremiumPreviewEmojiDescription">Отправка анимированных эмодзи из разных наборов в любые чаты.</string>
     <string name="PremiumPreviewProfileBadge">Значок подписчика</string>
     <string name="PremiumPreviewProfileBadgeDescription">Эксклюзивный значок Premium-подписчика рядом с именем.</string>
-    <string name="PremiumPreviewPaidMessages">"Платные сообщения "</string>
+    <string name="PremiumPreviewPaidMessages">Платные сообщения </string>
     <string name="PremiumPreviewPaidMessagesDescription">Сбор платы за сообщения от пользователей не в контактах или пишущих Вам первыми.</string>
     <string name="PremiumPreviewAnimatedProfiles">Активные видеоаватары</string>
     <string name="PremiumPreviewAnimatedProfilesDescription">Видеоаватары как способ самовыражения. Проигрываются в чатах и списке чатов.</string>
@@ -5881,7 +5881,7 @@
     <string name="GiftPremiumListFeaturesAndTerms">Ознакомиться с преимуществами подписки Telegram Premium можно *здесь*.</string>
     <string name="GiftPremium">Подарить Premium</string>
     <string name="GiftPremiumGifting">Подарить Premium</string>
-    <string name="SendAGift">"Отправить подарок "</string>
+    <string name="SendAGift">Отправить подарок </string>
     <string name="ProfileSendAGift">Отправить подарок</string>
     <string name="ProfileSendAGiftToChannel">Отправить подарок</string>
     <string name="GiftPremiumActivateForFree">Активировать бесплатно</string>
@@ -6406,7 +6406,7 @@
     <string name="ChooseBackground">Выберите фон</string>
     <string name="AreYouSureSendChatToBotTitle">Отправить %1$s боту %2$s?</string>
     <string name="AreYouSureSendChatToBotMessage">Вы точно хотите отправить **%1$s** боту **%2$s**?</string>
-    <string name="AreYouSureSendChatToBotAdd">" **%1$s** также будет добавлен в **%2$s**."</string>
+    <string name="AreYouSureSendChatToBotAdd"> **%1$s** также будет добавлен в **%2$s**.</string>
     <string name="AreYouSureSendChatToBotAddRights">**%1$s** также будет добавлен в **%2$s** и получит следующие права: %3$s.</string>
     <string name="MaxVideoSize">Максимальный размер видео</string>
     <string name="SaveToGalleryHintUser">Автоматическое сохранение всех новых медиафайлов из личных чатов в галерею устройства.</string>
@@ -7092,7 +7092,7 @@
     <string name="ReactionAddEmojiFromAnyPack">Вы можете добавить в список реакций эмодзи из любого набора.</string>
     <string name="ReactionUpdateReactionsBtn">Сохранить изменения</string>
     <string name="ReactionLevelRequiredBtn_one">Необходим уровень %1$d</string>
-    <string name="ReactionLevelRequiredBtn_other">"Необходим уровень %1$d "</string>
+    <string name="ReactionLevelRequiredBtn_other">Необходим уровень %1$d </string>
     <string name="MaximumReactionsHeader">Количество реакций на публикацию</string>
     <string name="MaximumReactionsValue_one">%d реакция</string>
     <string name="MaximumReactionsValue_other">%d реакций</string>
@@ -8526,8 +8526,8 @@
     <string name="ShowSensitiveContent">Показывать материалы 18+</string>
     <string name="ShowSensitiveContentInfo">Не скрывать медиа, предназначенные только для взрослых</string>
     <string name="ConfirmSensitiveContentTitle">Материалы 18+</string>
-    <string name="ConfirmSensitiveContentText">"Для просмотра материалов откровенного или деликатного характера подтвердите, что Вам 18 лет или более и Вы согласны изменить настройку. "</string>
-    <string name="Confirm">"Подтвердить "</string>
+    <string name="ConfirmSensitiveContentText">Для просмотра материалов откровенного или деликатного характера подтвердите, что Вам 18 лет или более и Вы согласны изменить настройку. </string>
+    <string name="Confirm">Подтвердить </string>
     <string name="MessageSensitiveContent">18+</string>
     <string name="MessageSensitiveContentShort">18+</string>
     <string name="MessageShowSensitiveContentMediaTitle">18+</string>
@@ -9004,7 +9004,7 @@
     <string name="StarGiftReasonPurchase">Покупка подарка</string>
     <string name="StarGiftReasonOffer">Предложение о покупке подарка</string>
     <string name="StarGiftReasonOfferRefund">Возврат средств за предложение о покупке</string>
-    <string name="StarGiftUpgradeGiftFrom">"Подарок от "</string>
+    <string name="StarGiftUpgradeGiftFrom">Подарок от </string>
     <string name="StarGiftTransactionGiftTransfer">Передача подарка</string>
     <string name="StarGiftTransactionGiftTransferRefund">Возврат средств за передачу подарка</string>
     <string name="StarGiftTransactionGiftSale">Продажа подарка</string>
@@ -9043,7 +9043,7 @@
     <string name="Gift2Stars">Отправить подарок</string>
     <string name="Gift2StarsInfo">Дарите **%s** подарки, которые можно хранить в профиле или обменять на звёзды.</string>
     <string name="Gift2StarsCollectibleInfo">Коллекционные подарки — это уникальные цифровые предметы, которые можно обменять или продать.</string>
-    <string name="Gift2StarsSelf">"Купить подарок "</string>
+    <string name="Gift2StarsSelf">Купить подарок </string>
     <string name="Gift2StarsSelfInfo1">Подарок можно добавить в профиль или отложить.</string>
     <string name="Gift2StarsSelfInfo2">Редкий подарок можно превратить в коллекционный и затем подарить другому пользователю.</string>
     <string name="Gift2StarsChannel">Отправить подарок</string>
@@ -9054,7 +9054,7 @@
     <string name="Gift2StarsInfoProfileLink">Подарки %s</string>
     <string name="Gift2Title">Отправить подарок</string>
     <string name="Gift2TitleSelf1">Купить подарок</string>
-    <string name="Gift2TitleSelf2">"Подарок себе "</string>
+    <string name="Gift2TitleSelf2">Подарок себе </string>
     <string name="Gift2Message">Ваше сообщение</string>
     <string name="Gift2MessageOptional">Ваше сообщение (необязательно)</string>
     <string name="Gift2MessagePremiumInfo">Ваше сообщение увидит только %s.</string>
@@ -9138,12 +9138,12 @@
     <string name="Gift2SendYourBalance_one">У Вас %d звезда</string>
     <string name="Gift2SendYourBalance_other">У Вас %d звезды</string>
     <string name="Gift2ActionTitle">Подарок от</string>
-    <string name="Gift2ActionTitleTo">"Подарок для "</string>
+    <string name="Gift2ActionTitleTo">Подарок для </string>
     <string name="Gift2AveragePriceHint" formatted="false">**&#11088;&#65039;%d** — средняя цена подарков **%s**.</string>
     <string name="Gift2ActionWonActionText">Вы купили этот подарок на аукционе за &#11088;&#65039;%s.</string>
     <string name="Gift2ActionUpgradeTitle">Улучшение от</string>
     <string name="Gift2ActionUpgradeUnknownTitle">Улучшение от анонима</string>
-    <string name="Gift2ActionSelfTitle">"Сохранённый подарок "</string>
+    <string name="Gift2ActionSelfTitle">Сохранённый подарок </string>
     <string name="Gift2ActionCraftedTitle">Изготовленный подарок</string>
     <string name="Gift2ActionPurchasedTitle">Купленный подарок</string>
     <string name="Gift2ActionUpgradedTitle">Улучшенный подарок</string>
@@ -9179,7 +9179,7 @@
     <string name="ProfileGiftsCount_other">%d подарка</string>
     <string name="ProfilePollsCount_one">%d опрос</string>
     <string name="ProfilePollsCount_other">%d опроса</string>
-    <string name="ProfileGiftsSend">"Отправить подарки "</string>
+    <string name="ProfileGiftsSend">Отправить подарки </string>
     <string name="ProfileGiftsSendChannel">Отправить подарки каналу</string>
     <string name="ProfileGiftsSendUser">Отправить подарок %s</string>
     <string name="Gift2TabAll">Все</string>
@@ -9343,7 +9343,7 @@
     <string name="YourTonBalance">Ваш баланс</string>
     <string name="StarsBuy">Купить звёзды</string>
     <string name="StarsBuyMore">Купить звёзды</string>
-    <string name="Gift2CaptionMore">"ещё "</string>
+    <string name="Gift2CaptionMore">ещё </string>
     <string name="Gift2SoldOutSheetTitle">Недоступен</string>
     <string name="Gift2SoldOutSheetSubtitle">Подарок уже распродан</string>
     <string name="Gift2SoldOutSheetFirstSale">Первая продажа</string>
@@ -9561,7 +9561,7 @@
     <string name="SearchMessagesFilterPrivate">Личные чаты</string>
     <string name="SearchMessagesFilterGroup">Группы</string>
     <string name="SearchMessagesFilterChannels">Каналы</string>
-    <string name="SearchMessagesFilterAllFrom">"Из всех чатов "</string>
+    <string name="SearchMessagesFilterAllFrom">Из всех чатов </string>
     <string name="SearchMessagesFilterPrivateFrom">Из личных чатов</string>
     <string name="SearchMessagesFilterGroupFrom">Из групп</string>
     <string name="SearchMessagesFilterChannelsFrom">Из каналов</string>
@@ -10646,7 +10646,7 @@
     <string name="GiftOfferOfferedTextTON2">Пользователь предлагает Вам **%2$s GRAM** за **%3$s**.</string>
     <string name="GiftOfferSentTitle">Предложение отправлено</string>
     <string name="GiftOfferSentText">Вы отправили **%2$s** предложение о покупке **%1$s**.</string>
-    <string name="GiftOfferOfferedTextStarsRejectedOut">"Вы отклонили предложение от **%1$s** о покупке Вашего подарка **%2$s** за **&#11088;&#65039;%3$s**. "</string>
+    <string name="GiftOfferOfferedTextStarsRejectedOut">Вы отклонили предложение от **%1$s** о покупке Вашего подарка **%2$s** за **&#11088;&#65039;%3$s**. </string>
     <string name="GiftOfferOfferedTextTONRejectedOut">Вы отклонили предложение от **%1$s** о покупке Вашего подарка **%2$s** за **%3$s GRAM**.</string>
     <string name="GiftOfferOfferedTextStarsRejected">**%1$s** отклонил(а) предложение продать Вам **%3$s** за **&#11088;&#65039;%2$s**.</string>
     <string name="GiftOfferOfferedTextTONRejected">**%1$s** отклонил(а) предложение продать Вам **%3$s** за **%2$s GRAM**.</string>
@@ -10740,7 +10740,7 @@
     <string name="StakeDiceReturnsInfo">Серия обнуляется после 3 &#127922; или изменения ставки.</string>
     <string name="StakeDicePlaceholder">Ваша ставка</string>
     <string name="StakeDiceButton">Сохранить и бросить</string>
-    <string name="StakeDiceToast">"Ваша ставка: &#128142; "</string>
+    <string name="StakeDiceToast">Ваша ставка: &#128142; </string>
     <string name="StakeDiceToastChange">изменить</string>
     <string name="StakeDiceToastButton">Отправить</string>
     <string name="StakeDiceActionYouWon">Вы выиграли &#128142; %s</string>
@@ -11082,7 +11082,7 @@
     <string name="GuardBotJoinRequestDeclined">Ваша заявка на вступление в **%1$s** отклонена</string>
     <string name="GuardBotJoinRequestQueued">Ваша заявка на вступление в **%1$s** отправлена администраторам</string>
     <string name="BotCantReadChatTooltip">У бота нет доступа ко всему чату — только к сообщениям, в которых он упомянут.</string>
-    <string name="GuestBotFor">" для "</string>
+    <string name="GuestBotFor"> для </string>
     <string name="WearAuthTitle">Telegram для WearOS</string>
     <string name="WearAuthText">Войдите в аккаунт в Telegram на устройстве c Wear OS, \nчтобы пользоваться приложением на смарт-часах.</string>
     <string name="WearAuthEmojis">Сверьте c эмодзи на часах</string>
@@ -13440,10 +13440,10 @@
     <string name="NotificationMessageUniqueStarGiftPrepaidUpgrade_two">%2$s отправил(а) улучшение стоимостью %1$d звёзд к Вашему подарку</string>
     <string name="NotificationMessageUniqueStarGiftPrepaidUpgrade_few">%2$s отправил(а) улучшение стоимостью %1$d звезды к Вашему подарку</string>
     <string name="NotificationMessageUniqueStarGiftPrepaidUpgrade_many">%2$s отправил(а) улучшение стоимостью %1$d звёзд к Вашему подарку</string>
-    <string name="NotificationPaidMedia_zero">"Медиаконтент за &#11088;&#65039; %1$d "</string>
-    <string name="NotificationPaidMedia_two">"Медиаконтент за &#11088;&#65039; %1$d "</string>
-    <string name="NotificationPaidMedia_few">"Медиаконтент за &#11088;&#65039; %1$d "</string>
-    <string name="NotificationPaidMedia_many">"Медиаконтент за &#11088;&#65039; %1$d "</string>
+    <string name="NotificationPaidMedia_zero">Медиаконтент за &#11088;&#65039; %1$d </string>
+    <string name="NotificationPaidMedia_two">Медиаконтент за &#11088;&#65039; %1$d </string>
+    <string name="NotificationPaidMedia_few">Медиаконтент за &#11088;&#65039; %1$d </string>
+    <string name="NotificationPaidMedia_many">Медиаконтент за &#11088;&#65039; %1$d </string>
     <string name="NotificationPinnedPaidMedia_zero">%2$s закрепил(а) публикацию стоимостью %1$d звезды</string>
     <string name="NotificationPinnedPaidMedia_two">%2$s закрепил(а) публикацию стоимостью %1$d звезды</string>
     <string name="NotificationPinnedPaidMedia_few">%2$s закрепил(а) публикацию стоимостью %1$d звезды</string>
@@ -13702,8 +13702,8 @@
     <string name="Reacted_two">%1$s с реакцией</string>
     <string name="Reacted_few">%1$s с реакцией</string>
     <string name="Reacted_many">%1$s с реакцией</string>
-    <string name="ReactionLevelRequiredBtn_zero">"Необходим уровень %1$d "</string>
-    <string name="ReactionLevelRequiredBtn_two">"Необходим уровень %1$d "</string>
+    <string name="ReactionLevelRequiredBtn_zero">Необходим уровень %1$d </string>
+    <string name="ReactionLevelRequiredBtn_two">Необходим уровень %1$d </string>
     <string name="ReactionLevelRequiredBtn_few">Необходим уровень %1$d</string>
     <string name="ReactionLevelRequiredBtn_many">Необходим уровень %1$d</string>
     <string name="ReactionMaxCountError_zero">Можно выбрать не более %1$d реакций.</string>
@@ -14235,10 +14235,10 @@
     <string name="TelegramContacts_two">%1$d контактов в Telegram</string>
     <string name="TelegramContacts_few">%1$d контакта в Telegram</string>
     <string name="TelegramContacts_many">%1$d контактов в Telegram</string>
-    <string name="ThemeInstallCount_zero">"Число установок: %1$d "</string>
-    <string name="ThemeInstallCount_two">"Число установок: %1$d "</string>
-    <string name="ThemeInstallCount_few">"Число установок: %1$d "</string>
-    <string name="ThemeInstallCount_many">"Число установок: %1$d "</string>
+    <string name="ThemeInstallCount_zero">Число установок: %1$d </string>
+    <string name="ThemeInstallCount_two">Число установок: %1$d </string>
+    <string name="ThemeInstallCount_few">Число установок: %1$d </string>
+    <string name="ThemeInstallCount_many">Число установок: %1$d </string>
     <string name="TimerPeriodPhotoSetSeconds_zero">Фотография исчезнет через **%d** секунд после открытия.</string>
     <string name="TimerPeriodPhotoSetSeconds_two">Фотография исчезнет через **%d** секунд после открытия.</string>
     <string name="TimerPeriodPhotoSetSeconds_few">Фотография исчезнет через **%d** секунды после открытия.</string>
