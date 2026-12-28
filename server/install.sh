@@ -37,7 +37,16 @@ systemctl daemon-reload
 systemctl enable --now kanyegram-otp
 systemctl restart kanyegram-otp
 
-./scripts/start-docker.sh
+# The published :main images are stale (layer 229), so build from source.
+# Teamgram is paused during the build to free memory, then started again.
+TG_DEPS="etcd redis mysql kafka minio"
+restore_teamgram() { docker start $TG_DEPS teamgram-server-teamgram-1 >/dev/null 2>&1 || true; }
+trap restore_teamgram EXIT
+docker stop teamgram-server-teamgram-1 $TG_DEPS >/dev/null 2>&1 || true
+compose=(docker compose --project-directory deploy/docker --env-file "$ENVF" -f deploy/docker/compose.yaml)
+"${compose[@]}" build --pull server
+"${compose[@]}" build --pull admin
+./scripts/start-docker.sh --no-pull
 
 echo
 echo "===== SEND THIS PUBLIC KEY ====="
