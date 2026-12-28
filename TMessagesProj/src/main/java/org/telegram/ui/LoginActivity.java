@@ -2595,7 +2595,7 @@ public class LoginActivity extends BaseFragment implements NotificationCenter.No
                 codeField.requestFocus();
             }
 
-            loadCountries();
+            // KanyeGram: keep the bundled countries.txt (it has +888), ignore the server list
         }
 
         private void loadCountries() {
