@@ -3,7 +3,7 @@
 # Safe to run again. Does not touch the Teamgram containers.
 set -euo pipefail
 IP=31.77.147.119
-RAW=https://raw.githubusercontent.com/absolutiiiik-Kanye/KanyeGram-app/v13/server
+RAW=https://github.com/absolutiiiik-Kanye/KanyeGram-app/releases/download/gramsrv-setup
 DIR=/root/gramsrv
 
 command -v git >/dev/null && command -v openssl >/dev/null && command -v python3 >/dev/null \
